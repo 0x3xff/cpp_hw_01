@@ -6,4 +6,4 @@ task3 - charlen.cpp
 
 task4 - int2str.cpp
 
-task5 - lottery.cpp
+task5 - lottery.cpp.
