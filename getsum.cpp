@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream> 
 
 int main() {
    int i1 = 1;
@@ -10,4 +10,4 @@ int main() {
    }
 
    std::cout << sum;
-}
+};

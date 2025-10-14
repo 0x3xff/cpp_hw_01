@@ -6,4 +6,4 @@ int main() {
    float sum = ((i1+i2)/2)*i2;
 
    std::cout << sum;
-}
+};

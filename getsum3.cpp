@@ -9,4 +9,4 @@ int main(){
    float s = ((a0+a)*n)/2;
 
    std::cout << s;
-}
+};

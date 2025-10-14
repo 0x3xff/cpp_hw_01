@@ -7,4 +7,4 @@ bool isneg(int var){
 int main(){
    int i = 10;
    std::cout << isneg(i) << '\n';
-}
+};
